@@ -1,0 +1,26 @@
+/* Custom utility classes for theme support */
+@layer utilities {
+  .text-accent {
+    color: var(--accent-primary);
+  }
+  
+  .bg-accent {
+    background-color: var(--accent-primary);
+  }
+  
+  .border-accent {
+    border-color: var(--accent-primary);
+  }
+  
+  .hover\:bg-accent-dark:hover {
+    background-color: var(--accent-dark);
+  }
+  
+  .hover\:text-accent-dark:hover {
+    color: var(--accent-dark);
+  }
+  
+  .border-accent-darker {
+    border-color: var(--accent-darker);
+  }
+}
